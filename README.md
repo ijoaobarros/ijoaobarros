@@ -1,6 +1,6 @@
 - 👋 Hi, I’m João Paulo.
 - 👀 I’m interested in programming and technology.
-- 🌱 I’m currently learning javascript and python.
+<!-- - 🌱 I’m currently learning javascript and python. -->
 - 📫 You can reach me on linkedin (https://www.linkedin.com/in/jp-auto/).
 
 
